@@ -1,4 +1,4 @@
-### 로그인
+## 로그인
 | 기능       | HTTP Method | URL                            |
 |:---------|:------------|:-------------------------------|
 | 로그인                | `POST`   | `/api/login`                         |
@@ -127,7 +127,7 @@
 </details>
 
 
-### 카드
+## 카드
 | 기능       | HTTP Method | URL                            |
 |:---------|:------------|:-------------------------------|
 | 컬럼/카드 목록 불러오기 | `POST`  | `/api/columns`                      |
@@ -397,8 +397,111 @@ value=3000
 </details>
 
 
-### 히스토리
+## 히스토리
 | 기능       | HTTP Method | URL                            |
 |:---------|:------------|:-------------------------------|
 | 활동 로그 목록 조회    | `GET`   | `/api/histories?historyId={historyId}&count={count}` |
 | 활동 로그 전체 삭제    | `DELETE`| `/api/histories`                     |
+
+<details>
+<summary>활동 로그 목록 조회</summary>
+<div markdown="1">
+# 반환될 JSON
+
+```json
+{
+    "statusCode": 200,
+    "message": {
+        "histories": [
+            {
+                "id": 48,
+                "action": "MOVE",
+                "cardTitle": "카드",
+                "previousColumnTitle": "제목2",
+                "currentColumnTitle": "제목1",
+                "actionDatetime": "2023-07-13T17:29:55"
+            },
+            {
+                "id": 47,
+                "action": "MOVE",
+                "cardTitle": "카드",
+                "previousColumnTitle": "제목2",
+                "currentColumnTitle": "제목1",
+                "actionDatetime": "2023-07-13T16:37:27"
+            },
+            {
+                "id": 46,
+                "action": "MOVE",
+                "cardTitle": "카드",
+                "previousColumnTitle": "제목2",
+                "currentColumnTitle": "제목1",
+                "actionDatetime": "2023-07-13T16:37:26"
+            },
+            {
+                "id": 45,
+                "action": "MOVE",
+                "cardTitle": "카드",
+                "previousColumnTitle": "제목2",
+                "currentColumnTitle": "제목1",
+                "actionDatetime": "2023-07-13T16:26:44"
+            },
+            {
+                "id": 44,
+                "action": "MOVE",
+                "cardTitle": "카드",
+                "previousColumnTitle": "제목2",
+                "currentColumnTitle": "제목1",
+                "actionDatetime": "2023-07-13T16:26:43"
+            },
+            {
+                "id": 43,
+                "action": "MOVE",
+                "cardTitle": "카드",
+                "previousColumnTitle": "제목2",
+                "currentColumnTitle": "제목1",
+                "actionDatetime": "2023-07-13T16:21:42"
+            },
+            {
+                "id": 42,
+                "action": "MOVE",
+                "cardTitle": "카드",
+                "previousColumnTitle": "제목2",
+                "currentColumnTitle": "제목1",
+                "actionDatetime": "2023-07-13T16:21:41"
+            },
+            {
+                "id": 41,
+                "action": "MODIFY",
+                "cardTitle": "카드",
+                "actionDatetime": "2023-07-13T16:21:39"
+            },
+            {
+                "id": 40,
+                "action": "DELETE",
+                "cardTitle": "카드",
+                "actionDatetime": "2023-07-13T16:06:33"
+            },
+            {
+                "id": 39,
+                "action": "CREATE",
+                "cardTitle": "카드",
+                "actionDateTime": "2023-07-13T16:06:32"
+            }
+        ],
+        "hasNext": true
+    }
+}
+```
+- /api/histories?historyId={historyId}&count={count}
+    - count: 한번에 불러올 로그 개수
+
+</div>
+</details>
+
+<details>
+<summary>활동 로그 전체 삭제</summary>
+<div markdown="1">
+
+
+</div>
+</details>
