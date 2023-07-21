@@ -232,6 +232,7 @@
 <details>
 <summary>카드 등록</summary>
 <div markdown="1">
+
 ## FE → BE Parameter
 
 - columnId는 `@PathVariable`
@@ -264,6 +265,7 @@
 <details>
 <summary>카드 제목/내용 수정</summary>
 <div markdown="1">
+
 ## FE → BE Parameter
 
 ```json
@@ -299,6 +301,7 @@
 <details>
 <summary>카드 위치 변경</summary>
 <div markdown="1">
+
 # FE → BE Parameter
 
 ```json
