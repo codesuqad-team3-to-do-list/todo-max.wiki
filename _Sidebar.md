@@ -10,6 +10,7 @@
 - [[ BackEnd | BackEnd ]]
 
 ## 💾 DB
+- [[ DDL | DDL ]]
 - [[ DML | DML ]]
 
 ## 🗂️ 기타 문서
