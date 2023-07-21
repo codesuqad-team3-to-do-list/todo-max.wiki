@@ -1,3 +1,17 @@
+# Git 전략
+
+<br>
+
+- 커밋 메시지 컨벤션
+- 브랜치 전략
+- PR 템플릿
+- Merge 템플릿
+- Issue 템플릿
+
+<br>
+<br>
+
+
 <h2 style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">커밋 메시지 컨벤션</h2><pre style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><code>[tag]/#[이슈번호]: [메시지]
 
 예시)
@@ -91,7 +105,7 @@ be-feat/#22-로그인기능
 
 <br>
 
-# 이슈 템플릿
+## 이슈 템플릿
 
 ```markdown
 [클래스] [제목]
