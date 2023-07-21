@@ -409,6 +409,7 @@ value=3000
 <details>
 <summary>활동 로그 목록 조회</summary>
 <div markdown="1">
+
 # 반환될 JSON
 
 ```json
