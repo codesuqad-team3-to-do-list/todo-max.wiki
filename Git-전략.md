@@ -57,7 +57,7 @@ be-feat/#22-로그인기능
 
 <br>
 
-## PR 양식
+## PR 템플릿
 
 ```
 ## What is this PR? 👓
@@ -79,7 +79,7 @@ be-feat/#22-로그인기능
 
 <br>
 
-## Merge 방식
+## Merge 템플릿
 
 ### PR Review
 
