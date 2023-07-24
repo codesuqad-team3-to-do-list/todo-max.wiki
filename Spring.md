@@ -32,13 +32,13 @@ public class JwtAuthorizationFilter implements Filter {
 
         HttpServletRequest httpServletRequest = (HttpServletRequest) request;
         
-		// api의 화이트리스트 여부 체크
+	// api의 화이트리스트 여부 체크
         if(whiteListCheck(httpServletRequest.getRequestURI())){
             chain.doFilter(request, response);
             return;
         }
 
-		// request header에 토큰 포함 여부 체크
+	// request header에 토큰 포함 여부 체크
         if(!isContainToken(httpServletRequest)){
             sendErrorApiResponse(response, new MalformedJwtException(""));
             return;
