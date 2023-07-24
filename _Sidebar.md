@@ -6,7 +6,7 @@
 
 ## 🔥 Trouble Shooting
 - [[ Infra | Infra ]]
-- [[ BackEnd | BackEnd ]]
+- [[ Spring | Spring ]]
 
 ## 💾 DB
 - [[ DDL | DDL ]]
